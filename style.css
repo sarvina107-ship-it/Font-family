@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.navbar{
+    background-color: #282829;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 100px;
+    align-items: center;
+}
+
+.logo{
+
+}
+
+.menu{
+    display: flex;
+    gap: 30px;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.item{
+    color: white;
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+main>h1{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 88px;
+leading-trim: NONE;
+line-height: 93px;
+letter-spacing: 0%;
+text-align: center;
+margin: 114px 348px;
+}
+
+
+.card{
+    width: 393px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card>h3{
+    font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 28px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+padding-top: 30px;
+padding-bottom: 10px;
+}
+
+.card>p{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+main{
+    padding: 0 100px;
+}
+
+.card_container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 60px;
+    gap: 30px;
+    margin-top: 114px;
+    margin-bottom: 102px;
+}
+
